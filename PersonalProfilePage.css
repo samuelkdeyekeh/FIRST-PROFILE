@@ -1,0 +1,67 @@
+*{background-color:white}
+
+.contactdetails{color: blue}
+
+.man{font-family:algerian; color:black; background-color: antiquewhite;}
+
+.fieldset{
+background-color: gray}
+
+.fixed-header
+{
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+img{
+    max-width: 25%;
+    height: auto;
+    align-items: left;
+    border-radius: 75%;
+    object-fit: contain;
+}
+.image-container{
+    display: block;
+    justify-content: center;
+    gap: 50px;
+
+}
+
+
+p{
+    background-color: rgb(162, 167, 176); 
+}
+    .new {
+      display: grid;
+      grid-template-columns: 1fr 1fr; /* Two equal columns */    
+       gap: 15px;
+       background-color: bisque;
+    }
+
+    .column {
+      padding: 20px;
+      border: 1px solid #533c3c;
+    }
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f0f0f0;
+}
+
+.note{
+  width: 50%;
+  margin: 75%;
+  padding: 25%;
+}
+
+
+
+    
+
